@@ -59,5 +59,9 @@ the results with the provided FUNCTION."
     (it "reads vectors" (expect "[x y z]" :read-results-to-be #'equal))
     (it "reads quasi-quotes" (expect "`(,(car '(x y z)))" :read-results-to-be #'equal))))
 
+;; Local Variables:
+;; read-symbol-shorthands: (("er-" . "elisp-reader-"))
+;; End:
+
 (provide 'elisp-reader-tests)
 ;;; elisp-reader-tests.el ends here

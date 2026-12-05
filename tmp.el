@@ -1,9 +1,5 @@
 ;;; tmp.el --- testing elisp-reader  -*- lexical-binding: t; -*-
 
-;; Local Variables:
-;; read-symbol-shorthands: (("er-" . "elisp-reader-"))
-;; End:
-
 ;;; Commentary:
 
 ;;; Code:
@@ -30,6 +26,10 @@
                  (let ((list (er-read-list in ?} t)))
                    `(list ,@(cl-loop for (key val) on list by #'cddr
                                      collect `(cons ,key ,val))))))
+
+;; Local Variables:
+;; read-symbol-shorthands: (("er-" . "elisp-reader-"))
+;; End:
 
 (provide 'tmp)
 ;;; tmp.el ends here

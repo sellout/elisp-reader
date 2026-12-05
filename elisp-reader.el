@@ -1,9 +1,5 @@
 ;;; elisp-reader.el --- A customizable Lisp reader -*- lexical-binding: t -*-
 
-;; Local Variables:
-;; read-symbol-shorthands: (("er-" . "elisp-reader-"))
-;; End:
-
 ;; Copyright (C) 2016 Mihai Bazon
 
 ;; Author: Mihai Bazon <mihai.bazon@gmail.com>
@@ -675,6 +671,10 @@ during byte compilation."
   (fset 'read (symbol-function 'er-read))
   (fset 'read-from-string (symbol-function 'er-read-from-string))
   (setq load-read-function (symbol-function 'er-read)))
+
+;; Local Variables:
+;; read-symbol-shorthands: (("er-" . "elisp-reader-"))
+;; End:
 
 (provide 'elisp-reader)
 ;;; elisp-reader.el ends here
